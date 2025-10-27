@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LÚMINA CASINO - Ruleta Premium</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎰 LÚMINA CASINO - RULETA PREMIADA 🎰</h1>
+
+  <div id="ruleta-container">
+    <canvas id="ruleta" width="400" height="400"></canvas>
+
+    <!-- Flecha -->
+    <div id="flecha" aria-hidden="true">
+      <svg width="36" height="36" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="12,18 4,6 20,6" fill="#e74c3c" stroke="#9b1f1f" stroke-width="0.6" />
+        <circle cx="12" cy="10" r="1.2" fill="rgba(255,255,255,0.6)"/>
+      </svg>
+    </div>
+
+    <div class="luces"></div>
+  </div>
+
+  <button id="boton">GIRAR RULETA</button>
+  <div id="puntos">💎 Puntos: <span id="contador">100</span></div>
+
+  <!-- Audios online -->
+  <audio id="audioGiro" src="https://www.soundjay.com/button/beep-07.mp3" preload="auto"></audio>
+  <audio id="audioPremio" src="https://www.soundjay.com/button/beep-10.mp3" preload="auto"></audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
